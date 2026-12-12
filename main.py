@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Write the real-life error message entry line for the grader.
 
-Monday, reported the way software would. Deterministic:
-no input, no network, no randomness.
+Monday, reported the way software would: the resource exists,
+it just refuses to load. Deterministic: no input, no network,
+no randomness.
 """
 
 import os
